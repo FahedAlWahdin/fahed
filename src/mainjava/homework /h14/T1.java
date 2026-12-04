@@ -1,3 +1,4 @@
+https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
 class Solution {
     public String removeDuplicates(String s) {
         StringBuilder sb = new StringBuilder();
