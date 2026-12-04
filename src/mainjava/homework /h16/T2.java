@@ -1,3 +1,4 @@
+https://leetcode.com/problems/find-the-town-judge/
 class Solution {
     public int findJudge(int n, int[][] trust) {
         // Якщо записів про довіру менше ніж n - 1, судді точно не існує
