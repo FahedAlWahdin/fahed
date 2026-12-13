@@ -1,7 +1,5 @@
 //https://leetcode.com/problems/fizz-buzz/
 
-import java.util.ArrayList;
-import java.util.List;
 
 class Solution {
     public List<String> fizzBuzz(int n) {
