@@ -1,4 +1,5 @@
-https://leetcode.com/problems/maximum-product-difference-between-two-pairs/
+//https://leetcode.com/problems/maximum-product-difference-between-two-pairs/
+
 class Solution {
     public int maxProductDifference(int[] nums) {
         int max1 = Integer.MIN_VALUE, max2 = Integer.MIN_VALUE;
