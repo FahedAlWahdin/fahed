@@ -1,4 +1,5 @@
-https://leetcode.com/problems/first-bad-version/
+//https://leetcode.com/problems/first-bad-version/
+
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
         int left = 1;
