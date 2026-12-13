@@ -1,4 +1,5 @@
-https://leetcode.com/problems/hamming-distance/
+//https://leetcode.com/problems/hamming-distance/
+
 class Solution {
     public int hammingDistance(int x, int y) {
         int xor = x ^ y;
