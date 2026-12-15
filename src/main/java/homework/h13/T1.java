@@ -1,4 +1,4 @@
-package homework.h06;
+package homework.h13;
 
 // base
 //https://leetcode.com/problems/first-bad-version/
