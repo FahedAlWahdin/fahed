@@ -8,4 +8,4 @@ public class T2 {
         return (high + 1) / 2 - low / 2;
     }
 }
-  
+}
