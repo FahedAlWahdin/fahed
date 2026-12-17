@@ -67,3 +67,6 @@ class CalculatorPropertyTest {
     assertThat(calculator.multiply(calculator.divide(dividend, divisor), divisor))
         .isEqualTo(dividend);
   }
+        .isEqualTo(dividend);
+  }
+}
