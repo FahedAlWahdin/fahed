@@ -8,3 +8,4 @@ public class T2 {
         return num == 0 || num % 10 != 0;
     }
 }
+}
