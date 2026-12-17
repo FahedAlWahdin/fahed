@@ -1,21 +1,22 @@
 package homework.h07;
 
 // advanced
-//https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+// https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
 public class T2 {
-  class Solution {
-    public int numberOfSteps(int num) {
-        int steps = 0;
-        
-        while (num > 0) {
-            if (num % 2 == 0) {
-                num /= 2; // Якщо число парне, ділимо на 2
-            } else {
-                num -= 1; // Якщо непарне, віднімаємо 1
+    static class Solution {
+        public int numberOfSteps(int num) {
+            int steps = 0;
+
+            while (num > 0) {
+                if (num % 2 == 0) {
+                    num /= 2;
+                } else {
+                    num -= 1;
+                }
+                steps++;
             }
-            steps++; // Збільшуємо лічильник кроків
+
+            return steps;
         }
-        
-        return steps;
     }
 }
